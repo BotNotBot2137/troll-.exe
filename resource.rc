@@ -1,0 +1,28 @@
+#define VERSION_MINI 1
+
+1 VERSIONINFO
+FILEVERSION     1,0,0,0
+PRODUCTVERSION  1,0,0,0
+FILEFLAGSMASK   0X3FL
+FILEFLAGS       0X0L
+FILEOS          0X40004L
+FILETYPE        0X1L
+FILESUBTYPE     0X0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0" // US English, Unicode
+        BEGIN
+            VALUE "FileDescription",  "SR20DET"  // <-- THIS IS WHAT TASK MANAGER READS
+            VALUE "FileVersion",      "1.0.0.0"
+            VALUE "InternalName",     "random"
+            VALUE "OriginalFilename", "random.exe"
+            VALUE "ProductName",      "System Monitor"
+            VALUE "ProductVersion",   "1.0.0.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
